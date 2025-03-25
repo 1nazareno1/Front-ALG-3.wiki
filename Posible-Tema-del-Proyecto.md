@@ -1,4 +1,3 @@
-# Posible Tema del Proyecto
 ## Cereales y calidad  (información por el momento)
 ### Procesamiento de cereales
 El equipo de trabajo se dedica al análisis, investigación aplicada y capacitación en el ámbito cerealero, además de ofrecer kits de ayuda.Está compuesto por los licenciados Carla Urrea Méndez y Guillermo Ramírez, quienes trabajan en la misma oficina y se comunican mediante WhatsApp,correo electrónico y unidades compartidas.
